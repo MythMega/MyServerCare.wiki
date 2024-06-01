@@ -26,7 +26,7 @@ Plusieurs presets existant :
 - Void
 
 
-## World Importer
+# World Importer
 
 importer vos mondes provenant de votre .minecraft en 2 clics.
 Sélectionnez les et c'est tout bon.
