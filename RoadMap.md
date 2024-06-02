@@ -1,7 +1,7 @@
 RoadMap in progress...
 
 
-## [Alpha] 1.2.0
+## [Alpha] 1.2.0a
 
 - Datapack Database Editor
 - Blank Datapack Generator
