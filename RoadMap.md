@@ -8,4 +8,6 @@ RoadMap in progress...
 - Send command through MCServCare
 - Dynamic Whitelist
 - Instant scoreboard generator
+- Automatic Minecraft Version downloader
+- Automatic Java Version downloader
 - and many other features
