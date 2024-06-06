@@ -3,7 +3,7 @@ RoadMap in progress...
 
 ## [Alpha] 1.2.0a : datapack-management-update
 
-> 0% complete
+> 30% complete
 
 - Datapack Database Editor [DONE]
 - Blank Datapack Generator [DONE]
@@ -21,7 +21,7 @@ RoadMap in progress...
 
 ## [Alpha] 1.3.0a : plugin-management-update
 
-> 30% complete
+> 0% complete
 
 - Plugin management (on/off + add/remove)
 - Update All Core Datapack [DONE]
