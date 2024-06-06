@@ -11,4 +11,5 @@ RoadMap in progress...
 - Automatic Minecraft Version downloader
 - Automatic Java Version downloader
 - Config Editor
+- Update All Core Datapack
 - and many other features
