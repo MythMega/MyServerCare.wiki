@@ -3,7 +3,7 @@ RoadMap in progress...
 
 ## [Alpha] 1.2.0a : datapack-management-update
 
-> 30% complete
+> 0% complete
 
 - Datapack Database Editor [DONE]
 - Blank Datapack Generator [DONE]
