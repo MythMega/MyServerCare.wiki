@@ -10,4 +10,5 @@ RoadMap in progress...
 - Instant scoreboard generator
 - Automatic Minecraft Version downloader
 - Automatic Java Version downloader
+- Config Editor
 - and many other features
