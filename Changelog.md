@@ -1,3 +1,9 @@
+## Alpha 1.2a Datapack-Update
+> Coming soon !
+
+See potential changelog here :
+[Alpha roadMap](https://github.com/MythMega/MyServerCare/wiki/RoadMap#alpha-120a)
+
 ## Alpha 1.1a World-Management-Update
 > Jun 1, 2024
 
