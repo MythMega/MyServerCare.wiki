@@ -3,13 +3,13 @@ RoadMap in progress...
 
 ## [Alpha] 1.2.0a
 
-- Datapack Database Editor
-- Blank Datapack Generator
+- Datapack Database Editor [DONE]
+- Blank Datapack Generator [WIP]
 - Send command through MCServCare
 - Dynamic Whitelist
 - Instant scoreboard generator
-- Automatic Minecraft Version downloader
-- Automatic Java Version downloader
-- Config Editor
-- Update All Core Datapack
+- Automatic Minecraft Version downloader [WIP]
+- Automatic Java Version downloader [WIP]
+- Config Editor [WIP]
+- Update All Core Datapack [DONE]
 - and many other features
