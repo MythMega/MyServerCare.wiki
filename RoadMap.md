@@ -24,6 +24,6 @@ RoadMap in progress...
 > 0% complete
 
 - Plugin management (on/off + add/remove)
-- Update All Core Datapack [DONE]
+- Update All Core Datapack [if required]
 
 - and many other features
